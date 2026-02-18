@@ -1,0 +1,16 @@
+{
+    "login": {
+        "username": "Admin",
+        "password": "admin123"
+    },
+    "employee": {
+        "firstName": "Indra",
+        "middleName": "Sena",
+        "lastName": "Reddy",
+        "loginUsername": "indra.sena",
+        "loginPassword": "Password@123",
+        "nationality": "Indian",
+        "gender": "Male",
+        "maritalStatus": "Single"
+    }
+}

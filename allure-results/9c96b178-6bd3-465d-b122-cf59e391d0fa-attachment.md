@@ -1,0 +1,667 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - generic:
+    - complementary [ref=e4]:
+      - navigation "Sidepanel" [ref=e5]:
+        - generic [ref=e6]:
+          - link "client brand banner" [ref=e7] [cursor=pointer]:
+            - /url: https://www.orangehrm.com/
+            - img "client brand banner" [ref=e9]
+          - text: 
+        - generic [ref=e10]:
+          - generic [ref=e11]:
+            - generic [ref=e12]:
+              - textbox "Search" [ref=e15]
+              - button "" [ref=e16] [cursor=pointer]:
+                - generic [ref=e17]: 
+            - separator [ref=e18]
+          - list [ref=e19]:
+            - listitem [ref=e20]:
+              - link "Admin" [ref=e21] [cursor=pointer]:
+                - /url: /web/index.php/admin/viewAdminModule
+                - generic [ref=e24]: Admin
+            - listitem [ref=e25]:
+              - link "PIM" [ref=e26] [cursor=pointer]:
+                - /url: /web/index.php/pim/viewPimModule
+                - generic [ref=e40]: PIM
+            - listitem [ref=e41]:
+              - link "Leave" [ref=e42] [cursor=pointer]:
+                - /url: /web/index.php/leave/viewLeaveModule
+                - generic [ref=e45]: Leave
+            - listitem [ref=e46]:
+              - link "Time" [ref=e47] [cursor=pointer]:
+                - /url: /web/index.php/time/viewTimeModule
+                - generic [ref=e53]: Time
+            - listitem [ref=e54]:
+              - link "Recruitment" [ref=e55] [cursor=pointer]:
+                - /url: /web/index.php/recruitment/viewRecruitmentModule
+                - generic [ref=e61]: Recruitment
+            - listitem [ref=e62]:
+              - link "My Info" [ref=e63] [cursor=pointer]:
+                - /url: /web/index.php/pim/viewMyDetails
+                - generic [ref=e69]: My Info
+            - listitem [ref=e70]:
+              - link "Performance" [ref=e71] [cursor=pointer]:
+                - /url: /web/index.php/performance/viewPerformanceModule
+                - generic [ref=e79]: Performance
+            - listitem [ref=e80]:
+              - link "Dashboard" [ref=e81] [cursor=pointer]:
+                - /url: /web/index.php/dashboard/index
+                - generic [ref=e84]: Dashboard
+            - listitem [ref=e85]:
+              - link "Directory" [ref=e86] [cursor=pointer]:
+                - /url: /web/index.php/directory/viewDirectory
+                - generic [ref=e89]: Directory
+            - listitem [ref=e90]:
+              - link "Maintenance" [ref=e91] [cursor=pointer]:
+                - /url: /web/index.php/maintenance/viewMaintenanceModule
+                - generic [ref=e95]: Maintenance
+            - listitem [ref=e96]:
+              - link "Claim" [ref=e97] [cursor=pointer]:
+                - /url: /web/index.php/claim/viewClaimModule
+                - img [ref=e100]
+                - generic [ref=e104]: Claim
+            - listitem [ref=e105]:
+              - link "Buzz" [ref=e106] [cursor=pointer]:
+                - /url: /web/index.php/buzz/viewBuzz
+                - generic [ref=e109]: Buzz
+    - banner [ref=e110]:
+      - generic [ref=e111]:
+        - generic [ref=e112]:
+          - text: 
+          - heading "PIM" [level=6] [ref=e114]
+        - link "Upgrade" [ref=e116]:
+          - /url: https://orangehrm.com/open-source/upgrade-to-advanced
+          - button "Upgrade" [ref=e117] [cursor=pointer]: Upgrade
+        - list [ref=e123]:
+          - listitem [ref=e124]:
+            - generic [ref=e125] [cursor=pointer]:
+              - img "profile picture" [ref=e126]
+              - paragraph [ref=e127]: Shiwani user
+              - generic [ref=e128]: 
+      - navigation "Topbar Menu" [ref=e130]:
+        - list [ref=e131]:
+          - listitem [ref=e132] [cursor=pointer]:
+            - generic [ref=e133]:
+              - text: Configuration
+              - generic [ref=e134]: 
+          - listitem [ref=e135] [cursor=pointer]:
+            - link "Employee List" [ref=e136]:
+              - /url: "#"
+          - listitem [ref=e137] [cursor=pointer]:
+            - link "Add Employee" [ref=e138]:
+              - /url: "#"
+          - listitem [ref=e139] [cursor=pointer]:
+            - link "Reports" [ref=e140]:
+              - /url: "#"
+          - button "" [ref=e142] [cursor=pointer]:
+            - generic [ref=e143]: 
+  - generic [ref=e144]:
+    - generic [ref=e148]:
+      - generic [ref=e149]:
+        - generic [ref=e150]:
+          - heading "John Doe" [level=6] [ref=e152]
+          - img "profile picture" [ref=e155] [cursor=pointer]
+        - tablist [ref=e156]:
+          - tab "Personal Details" [ref=e157]:
+            - link "Personal Details" [ref=e158] [cursor=pointer]:
+              - /url: /web/index.php/pim/viewPersonalDetails/empNumber/215
+          - tab "Contact Details" [ref=e159]:
+            - link "Contact Details" [ref=e160] [cursor=pointer]:
+              - /url: /web/index.php/pim/contactDetails/empNumber/215
+          - tab "Emergency Contacts" [ref=e161]:
+            - link "Emergency Contacts" [ref=e162] [cursor=pointer]:
+              - /url: /web/index.php/pim/viewEmergencyContacts/empNumber/215
+          - tab "Dependents" [ref=e163]:
+            - link "Dependents" [ref=e164] [cursor=pointer]:
+              - /url: /web/index.php/pim/viewDependents/empNumber/215
+          - tab "Immigration" [ref=e165]:
+            - link "Immigration" [ref=e166] [cursor=pointer]:
+              - /url: /web/index.php/pim/viewImmigration/empNumber/215
+          - tab "Job" [ref=e167]:
+            - link "Job" [ref=e168] [cursor=pointer]:
+              - /url: /web/index.php/pim/viewJobDetails/empNumber/215
+          - tab "Salary" [ref=e169]:
+            - link "Salary" [ref=e170] [cursor=pointer]:
+              - /url: /web/index.php/pim/viewSalaryList/empNumber/215
+          - tab "Tax Exemptions" [ref=e171]:
+            - link "Tax Exemptions" [ref=e172] [cursor=pointer]:
+              - /url: /web/index.php/pim/viewUsTaxExemptions/empNumber/215
+          - tab "Report-to" [ref=e173]:
+            - link "Report-to" [ref=e174] [cursor=pointer]:
+              - /url: /web/index.php/pim/viewReportToDetails/empNumber/215
+          - tab "Qualifications" [ref=e175]:
+            - link "Qualifications" [ref=e176] [cursor=pointer]:
+              - /url: /web/index.php/pim/viewQualifications/empNumber/215
+          - tab "Memberships" [ref=e177]:
+            - link "Memberships" [ref=e178] [cursor=pointer]:
+              - /url: /web/index.php/pim/viewMemberships/empNumber/215
+      - generic [ref=e179]:
+        - generic [ref=e180]:
+          - heading "Personal Details" [level=6] [ref=e181]
+          - separator [ref=e182]
+          - generic [ref=e183]:
+            - generic [ref=e184]:
+              - generic [ref=e187]:
+                - generic [ref=e189]: Employee Full Name*
+                - generic [ref=e190]:
+                  - textbox "First Name" [ref=e193]: John
+                  - textbox "Middle Name" [ref=e196]: A
+                  - textbox "Last Name" [ref=e199]: Doe
+              - generic [ref=e202]:
+                - generic [ref=e204]: Nickname
+                - textbox [ref=e206]
+            - separator [ref=e207]
+            - generic [ref=e208]:
+              - generic [ref=e209]:
+                - generic [ref=e211]:
+                  - generic [ref=e213]: Employee Id
+                  - textbox [ref=e215]: "0417"
+                - generic [ref=e217]:
+                  - generic [ref=e219]: Other Id
+                  - textbox [ref=e221]
+              - generic [ref=e222]:
+                - generic [ref=e224]:
+                  - generic [ref=e226]: Driver's License Number
+                  - textbox [ref=e228]
+                - generic [ref=e230]:
+                  - generic [ref=e232]: License Expiry Date
+                  - generic [ref=e235]:
+                    - textbox "yyyy-dd-mm" [ref=e236]
+                    - generic [ref=e237] [cursor=pointer]: 
+              - generic [ref=e238]:
+                - generic [ref=e240]:
+                  - generic [ref=e242]: SSN Number
+                  - textbox [ref=e244]
+                - generic [ref=e246]:
+                  - generic [ref=e248]: SIN Number
+                  - textbox [ref=e250]
+            - separator [ref=e251]
+            - generic [ref=e252]:
+              - generic [ref=e253]:
+                - generic [ref=e255]:
+                  - generic [ref=e257]: Nationality
+                  - generic [ref=e259]:
+                    - generic [ref=e260] [cursor=pointer]:
+                      - generic [active] [ref=e261]: "-- Select --"
+                      - generic [ref=e263]: 
+                    - listbox [ref=e264]:
+                      - option "-- Select --" [ref=e265] [cursor=pointer]
+                      - option "Afganistan" [ref=e266] [cursor=pointer]:
+                        - generic [ref=e267]: Afganistan
+                      - option "Afghan" [ref=e268] [cursor=pointer]:
+                        - generic [ref=e269]: Afghan
+                      - option "Albanian" [ref=e270] [cursor=pointer]:
+                        - generic [ref=e271]: Albanian
+                      - option "Algerian" [ref=e272] [cursor=pointer]:
+                        - generic [ref=e273]: Algerian
+                      - option "American" [ref=e274] [cursor=pointer]:
+                        - generic [ref=e275]: American
+                      - option "Andorran" [ref=e276] [cursor=pointer]:
+                        - generic [ref=e277]: Andorran
+                      - option "Angolan" [ref=e278] [cursor=pointer]:
+                        - generic [ref=e279]: Angolan
+                      - option "Antiguans" [ref=e280] [cursor=pointer]:
+                        - generic [ref=e281]: Antiguans
+                      - option "Argentinean" [ref=e282] [cursor=pointer]:
+                        - generic [ref=e283]: Argentinean
+                      - option "Armenian" [ref=e284] [cursor=pointer]:
+                        - generic [ref=e285]: Armenian
+                      - option "Australian" [ref=e286] [cursor=pointer]:
+                        - generic [ref=e287]: Australian
+                      - option "Austrian" [ref=e288] [cursor=pointer]:
+                        - generic [ref=e289]: Austrian
+                      - option "Azerbaijani" [ref=e290] [cursor=pointer]:
+                        - generic [ref=e291]: Azerbaijani
+                      - option "Bahamian" [ref=e292] [cursor=pointer]:
+                        - generic [ref=e293]: Bahamian
+                      - option "Bahraini" [ref=e294] [cursor=pointer]:
+                        - generic [ref=e295]: Bahraini
+                      - option "Bangladeshi" [ref=e296] [cursor=pointer]:
+                        - generic [ref=e297]: Bangladeshi
+                      - option "Barbadian" [ref=e298] [cursor=pointer]:
+                        - generic [ref=e299]: Barbadian
+                      - option "Barbudans" [ref=e300] [cursor=pointer]:
+                        - generic [ref=e301]: Barbudans
+                      - option "Batswana" [ref=e302] [cursor=pointer]:
+                        - generic [ref=e303]: Batswana
+                      - option "Belarusian" [ref=e304] [cursor=pointer]:
+                        - generic [ref=e305]: Belarusian
+                      - option "Belgian" [ref=e306] [cursor=pointer]:
+                        - generic [ref=e307]: Belgian
+                      - option "Belizean" [ref=e308] [cursor=pointer]:
+                        - generic [ref=e309]: Belizean
+                      - option "Beninese" [ref=e310] [cursor=pointer]:
+                        - generic [ref=e311]: Beninese
+                      - option "Bhutanese" [ref=e312] [cursor=pointer]:
+                        - generic [ref=e313]: Bhutanese
+                      - option "Bolivian" [ref=e314] [cursor=pointer]:
+                        - generic [ref=e315]: Bolivian
+                      - option "Bosnian" [ref=e316] [cursor=pointer]:
+                        - generic [ref=e317]: Bosnian
+                      - option "Brazilian" [ref=e318] [cursor=pointer]:
+                        - generic [ref=e319]: Brazilian
+                      - option "British" [ref=e320] [cursor=pointer]:
+                        - generic [ref=e321]: British
+                      - option "Bruneian" [ref=e322] [cursor=pointer]:
+                        - generic [ref=e323]: Bruneian
+                      - option "Bulgarian" [ref=e324] [cursor=pointer]:
+                        - generic [ref=e325]: Bulgarian
+                      - option "Burkinabe" [ref=e326] [cursor=pointer]:
+                        - generic [ref=e327]: Burkinabe
+                      - option "Burmese" [ref=e328] [cursor=pointer]:
+                        - generic [ref=e329]: Burmese
+                      - option "Burundian" [ref=e330] [cursor=pointer]:
+                        - generic [ref=e331]: Burundian
+                      - option "Cambodian" [ref=e332] [cursor=pointer]:
+                        - generic [ref=e333]: Cambodian
+                      - option "Cameroonian" [ref=e334] [cursor=pointer]:
+                        - generic [ref=e335]: Cameroonian
+                      - option "Canadian" [ref=e336] [cursor=pointer]:
+                        - generic [ref=e337]: Canadian
+                      - option "Cape Verdean" [ref=e338] [cursor=pointer]:
+                        - generic [ref=e339]: Cape Verdean
+                      - option "Central African" [ref=e340] [cursor=pointer]:
+                        - generic [ref=e341]: Central African
+                      - option "Chadian" [ref=e342] [cursor=pointer]:
+                        - generic [ref=e343]: Chadian
+                      - option "Chilean" [ref=e344] [cursor=pointer]:
+                        - generic [ref=e345]: Chilean
+                      - option "Chinese" [ref=e346] [cursor=pointer]:
+                        - generic [ref=e347]: Chinese
+                      - option "Colombian" [ref=e348] [cursor=pointer]:
+                        - generic [ref=e349]: Colombian
+                      - option "Comoran" [ref=e350] [cursor=pointer]:
+                        - generic [ref=e351]: Comoran
+                      - option "Congolese" [ref=e352] [cursor=pointer]:
+                        - generic [ref=e353]: Congolese
+                      - option "Costa Rican" [ref=e354] [cursor=pointer]:
+                        - generic [ref=e355]: Costa Rican
+                      - option "Croatian" [ref=e356] [cursor=pointer]:
+                        - generic [ref=e357]: Croatian
+                      - option "Cuban" [ref=e358] [cursor=pointer]:
+                        - generic [ref=e359]: Cuban
+                      - option "Cypriot" [ref=e360] [cursor=pointer]:
+                        - generic [ref=e361]: Cypriot
+                      - option "Czech" [ref=e362] [cursor=pointer]:
+                        - generic [ref=e363]: Czech
+                      - option "Danish" [ref=e364] [cursor=pointer]:
+                        - generic [ref=e365]: Danish
+                      - option "Djibouti" [ref=e366] [cursor=pointer]:
+                        - generic [ref=e367]: Djibouti
+                      - option "Dominican" [ref=e368] [cursor=pointer]:
+                        - generic [ref=e369]: Dominican
+                      - option "Dutch" [ref=e370] [cursor=pointer]:
+                        - generic [ref=e371]: Dutch
+                      - option "East Timorese" [ref=e372] [cursor=pointer]:
+                        - generic [ref=e373]: East Timorese
+                      - option "Ecuadorean" [ref=e374] [cursor=pointer]:
+                        - generic [ref=e375]: Ecuadorean
+                      - option "Egyptian" [ref=e376] [cursor=pointer]:
+                        - generic [ref=e377]: Egyptian
+                      - option "Emirian" [ref=e378] [cursor=pointer]:
+                        - generic [ref=e379]: Emirian
+                      - option "Equatorial Guinean" [ref=e380] [cursor=pointer]:
+                        - generic [ref=e381]: Equatorial Guinean
+                      - option "Eritrean" [ref=e382] [cursor=pointer]:
+                        - generic [ref=e383]: Eritrean
+                      - option "Estonian" [ref=e384] [cursor=pointer]:
+                        - generic [ref=e385]: Estonian
+                      - option "Ethiopian" [ref=e386] [cursor=pointer]:
+                        - generic [ref=e387]: Ethiopian
+                      - option "Fijian" [ref=e388] [cursor=pointer]:
+                        - generic [ref=e389]: Fijian
+                      - option "Filipino" [ref=e390] [cursor=pointer]:
+                        - generic [ref=e391]: Filipino
+                      - option "Finnish" [ref=e392] [cursor=pointer]:
+                        - generic [ref=e393]: Finnish
+                      - option "French" [ref=e394] [cursor=pointer]:
+                        - generic [ref=e395]: French
+                      - option "Gabonese" [ref=e396] [cursor=pointer]:
+                        - generic [ref=e397]: Gabonese
+                      - option "Gambian" [ref=e398] [cursor=pointer]:
+                        - generic [ref=e399]: Gambian
+                      - option "Georgian" [ref=e400] [cursor=pointer]:
+                        - generic [ref=e401]: Georgian
+                      - option "German" [ref=e402] [cursor=pointer]:
+                        - generic [ref=e403]: German
+                      - option "Ghanaian" [ref=e404] [cursor=pointer]:
+                        - generic [ref=e405]: Ghanaian
+                      - option "Greek" [ref=e406] [cursor=pointer]:
+                        - generic [ref=e407]: Greek
+                      - option "Grenadian" [ref=e408] [cursor=pointer]:
+                        - generic [ref=e409]: Grenadian
+                      - option "Guatemalan" [ref=e410] [cursor=pointer]:
+                        - generic [ref=e411]: Guatemalan
+                      - option "Guinea-Bissauan" [ref=e412] [cursor=pointer]:
+                        - generic [ref=e413]: Guinea-Bissauan
+                      - option "Guinean" [ref=e414] [cursor=pointer]:
+                        - generic [ref=e415]: Guinean
+                      - option "Guyanese" [ref=e416] [cursor=pointer]:
+                        - generic [ref=e417]: Guyanese
+                      - option "Haitian" [ref=e418] [cursor=pointer]:
+                        - generic [ref=e419]: Haitian
+                      - option "Herzegovinian" [ref=e420] [cursor=pointer]:
+                        - generic [ref=e421]: Herzegovinian
+                      - option "Honduran" [ref=e422] [cursor=pointer]:
+                        - generic [ref=e423]: Honduran
+                      - option "Hungarian" [ref=e424] [cursor=pointer]:
+                        - generic [ref=e425]: Hungarian
+                      - option "I-Kiribati" [ref=e426] [cursor=pointer]:
+                        - generic [ref=e427]: I-Kiribati
+                      - option "Icelander" [ref=e428] [cursor=pointer]:
+                        - generic [ref=e429]: Icelander
+                      - option "Indian" [ref=e430] [cursor=pointer]:
+                        - generic [ref=e431]: Indian
+                      - option "Indonesian" [ref=e432] [cursor=pointer]:
+                        - generic [ref=e433]: Indonesian
+                      - option "Iranian" [ref=e434] [cursor=pointer]:
+                        - generic [ref=e435]: Iranian
+                      - option "Iraqi" [ref=e436] [cursor=pointer]:
+                        - generic [ref=e437]: Iraqi
+                      - option "Irish" [ref=e438] [cursor=pointer]:
+                        - generic [ref=e439]: Irish
+                      - option "Israeli" [ref=e440] [cursor=pointer]:
+                        - generic [ref=e441]: Israeli
+                      - option "Italian" [ref=e442] [cursor=pointer]:
+                        - generic [ref=e443]: Italian
+                      - option "Ivorian" [ref=e444] [cursor=pointer]:
+                        - generic [ref=e445]: Ivorian
+                      - option "Jamaican" [ref=e446] [cursor=pointer]:
+                        - generic [ref=e447]: Jamaican
+                      - option "Japanese" [ref=e448] [cursor=pointer]:
+                        - generic [ref=e449]: Japanese
+                      - option "Jordanian" [ref=e450] [cursor=pointer]:
+                        - generic [ref=e451]: Jordanian
+                      - option "Kazakhstani" [ref=e452] [cursor=pointer]:
+                        - generic [ref=e453]: Kazakhstani
+                      - option "Kenyan" [ref=e454] [cursor=pointer]:
+                        - generic [ref=e455]: Kenyan
+                      - option "Kittian and Nevisian" [ref=e456] [cursor=pointer]:
+                        - generic [ref=e457]: Kittian and Nevisian
+                      - option "Kuwaiti" [ref=e458] [cursor=pointer]:
+                        - generic [ref=e459]: Kuwaiti
+                      - option "Kyrgyz" [ref=e460] [cursor=pointer]:
+                        - generic [ref=e461]: Kyrgyz
+                      - option "Laotian" [ref=e462] [cursor=pointer]:
+                        - generic [ref=e463]: Laotian
+                      - option "Latvian" [ref=e464] [cursor=pointer]:
+                        - generic [ref=e465]: Latvian
+                      - option "Lebanese" [ref=e466] [cursor=pointer]:
+                        - generic [ref=e467]: Lebanese
+                      - option "Liberian" [ref=e468] [cursor=pointer]:
+                        - generic [ref=e469]: Liberian
+                      - option "Libyan" [ref=e470] [cursor=pointer]:
+                        - generic [ref=e471]: Libyan
+                      - option "Liechtensteiner" [ref=e472] [cursor=pointer]:
+                        - generic [ref=e473]: Liechtensteiner
+                      - option "Lithuanian" [ref=e474] [cursor=pointer]:
+                        - generic [ref=e475]: Lithuanian
+                      - option "Luxembourger" [ref=e476] [cursor=pointer]:
+                        - generic [ref=e477]: Luxembourger
+                      - option "Macedonian" [ref=e478] [cursor=pointer]:
+                        - generic [ref=e479]: Macedonian
+                      - option "Malagasy" [ref=e480] [cursor=pointer]:
+                        - generic [ref=e481]: Malagasy
+                      - option "Malawian" [ref=e482] [cursor=pointer]:
+                        - generic [ref=e483]: Malawian
+                      - option "Malaysian" [ref=e484] [cursor=pointer]:
+                        - generic [ref=e485]: Malaysian
+                      - option "Maldivan" [ref=e486] [cursor=pointer]:
+                        - generic [ref=e487]: Maldivan
+                      - option "Malian" [ref=e488] [cursor=pointer]:
+                        - generic [ref=e489]: Malian
+                      - option "Maltese" [ref=e490] [cursor=pointer]:
+                        - generic [ref=e491]: Maltese
+                      - option "Marshallese" [ref=e492] [cursor=pointer]:
+                        - generic [ref=e493]: Marshallese
+                      - option "Mauritanian" [ref=e494] [cursor=pointer]:
+                        - generic [ref=e495]: Mauritanian
+                      - option "Mauritian" [ref=e496] [cursor=pointer]:
+                        - generic [ref=e497]: Mauritian
+                      - option "Mexican" [ref=e498] [cursor=pointer]:
+                        - generic [ref=e499]: Mexican
+                      - option "Micronesian" [ref=e500] [cursor=pointer]:
+                        - generic [ref=e501]: Micronesian
+                      - option "Moldovan" [ref=e502] [cursor=pointer]:
+                        - generic [ref=e503]: Moldovan
+                      - option "Monacan" [ref=e504] [cursor=pointer]:
+                        - generic [ref=e505]: Monacan
+                      - option "Mongolian" [ref=e506] [cursor=pointer]:
+                        - generic [ref=e507]: Mongolian
+                      - option "Moroccan" [ref=e508] [cursor=pointer]:
+                        - generic [ref=e509]: Moroccan
+                      - option "Mosotho" [ref=e510] [cursor=pointer]:
+                        - generic [ref=e511]: Mosotho
+                      - option "Motswana" [ref=e512] [cursor=pointer]:
+                        - generic [ref=e513]: Motswana
+                      - option "Mozambican" [ref=e514] [cursor=pointer]:
+                        - generic [ref=e515]: Mozambican
+                      - option "Namibian" [ref=e516] [cursor=pointer]:
+                        - generic [ref=e517]: Namibian
+                      - option "Nauruan" [ref=e518] [cursor=pointer]:
+                        - generic [ref=e519]: Nauruan
+                      - option "Nepalese" [ref=e520] [cursor=pointer]:
+                        - generic [ref=e521]: Nepalese
+                      - option "New Zealander" [ref=e522] [cursor=pointer]:
+                        - generic [ref=e523]: New Zealander
+                      - option "Nicaraguan" [ref=e524] [cursor=pointer]:
+                        - generic [ref=e525]: Nicaraguan
+                      - option "Nigerian" [ref=e526] [cursor=pointer]:
+                        - generic [ref=e527]: Nigerian
+                      - option "Nigerien" [ref=e528] [cursor=pointer]:
+                        - generic [ref=e529]: Nigerien
+                      - option "North Korean" [ref=e530] [cursor=pointer]:
+                        - generic [ref=e531]: North Korean
+                      - option "Northern Irish" [ref=e532] [cursor=pointer]:
+                        - generic [ref=e533]: Northern Irish
+                      - option "Norwegian" [ref=e534] [cursor=pointer]:
+                        - generic [ref=e535]: Norwegian
+                      - option "Omani" [ref=e536] [cursor=pointer]:
+                        - generic [ref=e537]: Omani
+                      - option "Pakistani" [ref=e538] [cursor=pointer]:
+                        - generic [ref=e539]: Pakistani
+                      - option "Palauan" [ref=e540] [cursor=pointer]:
+                        - generic [ref=e541]: Palauan
+                      - option "Panamanian" [ref=e542] [cursor=pointer]:
+                        - generic [ref=e543]: Panamanian
+                      - option "Papua New Guinean" [ref=e544] [cursor=pointer]:
+                        - generic [ref=e545]: Papua New Guinean
+                      - option "Paraguayan" [ref=e546] [cursor=pointer]:
+                        - generic [ref=e547]: Paraguayan
+                      - option "Peruvian" [ref=e548] [cursor=pointer]:
+                        - generic [ref=e549]: Peruvian
+                      - option "Polish" [ref=e550] [cursor=pointer]:
+                        - generic [ref=e551]: Polish
+                      - option "Portuguese" [ref=e552] [cursor=pointer]:
+                        - generic [ref=e553]: Portuguese
+                      - option "Qatari" [ref=e554] [cursor=pointer]:
+                        - generic [ref=e555]: Qatari
+                      - option "Romanian" [ref=e556] [cursor=pointer]:
+                        - generic [ref=e557]: Romanian
+                      - option "Russian" [ref=e558] [cursor=pointer]:
+                        - generic [ref=e559]: Russian
+                      - option "Rwandan" [ref=e560] [cursor=pointer]:
+                        - generic [ref=e561]: Rwandan
+                      - option "Saint Lucian" [ref=e562] [cursor=pointer]:
+                        - generic [ref=e563]: Saint Lucian
+                      - option "Salvadoran" [ref=e564] [cursor=pointer]:
+                        - generic [ref=e565]: Salvadoran
+                      - option "Samoan" [ref=e566] [cursor=pointer]:
+                        - generic [ref=e567]: Samoan
+                      - option "San Marinese" [ref=e568] [cursor=pointer]:
+                        - generic [ref=e569]: San Marinese
+                      - option "Sao Tomean" [ref=e570] [cursor=pointer]:
+                        - generic [ref=e571]: Sao Tomean
+                      - option "Saudi" [ref=e572] [cursor=pointer]:
+                        - generic [ref=e573]: Saudi
+                      - option "Scottish" [ref=e574] [cursor=pointer]:
+                        - generic [ref=e575]: Scottish
+                      - option "Senegalese" [ref=e576] [cursor=pointer]:
+                        - generic [ref=e577]: Senegalese
+                      - option "Serbian" [ref=e578] [cursor=pointer]:
+                        - generic [ref=e579]: Serbian
+                      - option "Seychellois" [ref=e580] [cursor=pointer]:
+                        - generic [ref=e581]: Seychellois
+                      - option "Sierra Leonean" [ref=e582] [cursor=pointer]:
+                        - generic [ref=e583]: Sierra Leonean
+                      - option "Singaporean" [ref=e584] [cursor=pointer]:
+                        - generic [ref=e585]: Singaporean
+                      - option "Slovakian" [ref=e586] [cursor=pointer]:
+                        - generic [ref=e587]: Slovakian
+                      - option "Slovenian" [ref=e588] [cursor=pointer]:
+                        - generic [ref=e589]: Slovenian
+                      - option "Solomon Islander" [ref=e590] [cursor=pointer]:
+                        - generic [ref=e591]: Solomon Islander
+                      - option "Somali" [ref=e592] [cursor=pointer]:
+                        - generic [ref=e593]: Somali
+                      - option "South African" [ref=e594] [cursor=pointer]:
+                        - generic [ref=e595]: South African
+                      - option "South Korean" [ref=e596] [cursor=pointer]:
+                        - generic [ref=e597]: South Korean
+                      - option "Spanish" [ref=e598] [cursor=pointer]:
+                        - generic [ref=e599]: Spanish
+                      - option "Sri Lankan" [ref=e600] [cursor=pointer]:
+                        - generic [ref=e601]: Sri Lankan
+                      - option "Sudanese" [ref=e602] [cursor=pointer]:
+                        - generic [ref=e603]: Sudanese
+                      - option "Surinamer" [ref=e604] [cursor=pointer]:
+                        - generic [ref=e605]: Surinamer
+                      - option "Swazi" [ref=e606] [cursor=pointer]:
+                        - generic [ref=e607]: Swazi
+                      - option "Swedish" [ref=e608] [cursor=pointer]:
+                        - generic [ref=e609]: Swedish
+                      - option "Swiss" [ref=e610] [cursor=pointer]:
+                        - generic [ref=e611]: Swiss
+                      - option "Syrian" [ref=e612] [cursor=pointer]:
+                        - generic [ref=e613]: Syrian
+                      - option "Taiwanese" [ref=e614] [cursor=pointer]:
+                        - generic [ref=e615]: Taiwanese
+                      - option "Tajik" [ref=e616] [cursor=pointer]:
+                        - generic [ref=e617]: Tajik
+                      - option "Tanzanian" [ref=e618] [cursor=pointer]:
+                        - generic [ref=e619]: Tanzanian
+                      - option "Thai" [ref=e620] [cursor=pointer]:
+                        - generic [ref=e621]: Thai
+                      - option "Togolese" [ref=e622] [cursor=pointer]:
+                        - generic [ref=e623]: Togolese
+                      - option "Tongan" [ref=e624] [cursor=pointer]:
+                        - generic [ref=e625]: Tongan
+                      - option "Trinidadian or Tobagonian" [ref=e626] [cursor=pointer]:
+                        - generic [ref=e627]: Trinidadian or Tobagonian
+                      - option "Tunisian" [ref=e628] [cursor=pointer]:
+                        - generic [ref=e629]: Tunisian
+                      - option "Turkish" [ref=e630] [cursor=pointer]:
+                        - generic [ref=e631]: Turkish
+                      - option "Tuvaluan" [ref=e632] [cursor=pointer]:
+                        - generic [ref=e633]: Tuvaluan
+                      - option "Ugandan" [ref=e634] [cursor=pointer]:
+                        - generic [ref=e635]: Ugandan
+                      - option "Ukrainian" [ref=e636] [cursor=pointer]:
+                        - generic [ref=e637]: Ukrainian
+                      - option "Uruguayan" [ref=e638] [cursor=pointer]:
+                        - generic [ref=e639]: Uruguayan
+                      - option "Uzbekistani" [ref=e640] [cursor=pointer]:
+                        - generic [ref=e641]: Uzbekistani
+                      - option "Venezuelan" [ref=e642] [cursor=pointer]:
+                        - generic [ref=e643]: Venezuelan
+                      - option "Vietnamese" [ref=e644] [cursor=pointer]:
+                        - generic [ref=e645]: Vietnamese
+                      - option "Welsh" [ref=e646] [cursor=pointer]:
+                        - generic [ref=e647]: Welsh
+                      - option "Yemenite" [ref=e648] [cursor=pointer]:
+                        - generic [ref=e649]: Yemenite
+                      - option "Zambian" [ref=e650] [cursor=pointer]:
+                        - generic [ref=e651]: Zambian
+                      - option "Zimbabwean" [ref=e652] [cursor=pointer]:
+                        - generic [ref=e653]: Zimbabwean
+                - generic [ref=e655]:
+                  - generic [ref=e657]: Marital Status
+                  - generic [ref=e660] [cursor=pointer]:
+                    - generic [ref=e661]: "-- Select --"
+                    - generic [ref=e663]: 
+              - generic [ref=e664]:
+                - generic [ref=e666]:
+                  - generic [ref=e668]: Date of Birth
+                  - generic [ref=e671]:
+                    - textbox "yyyy-dd-mm" [ref=e672]
+                    - generic [ref=e673] [cursor=pointer]: 
+                - generic [ref=e675]:
+                  - generic [ref=e677]: Gender
+                  - generic [ref=e678]:
+                    - generic [ref=e682] [cursor=pointer]:
+                      - radio "Male" [ref=e683]
+                      - text: Male
+                    - generic [ref=e688] [cursor=pointer]:
+                      - radio "Female" [ref=e689]
+                      - text: Female
+            - separator [ref=e691]
+            - generic [ref=e693]:
+              - generic [ref=e695]:
+                - generic [ref=e697]: Military Service
+                - textbox [ref=e699]
+              - generic [ref=e701]:
+                - generic [ref=e703]: Smoker
+                - generic [ref=e706] [cursor=pointer]:
+                  - checkbox " Yes" [ref=e707]
+                  - generic [ref=e709]: 
+                  - text: "Yes"
+            - separator [ref=e710]
+            - generic [ref=e711]:
+              - paragraph [ref=e712]: "* Required"
+              - button "Save" [ref=e713] [cursor=pointer]
+        - generic [ref=e714]:
+          - separator [ref=e715]
+          - generic [ref=e716]:
+            - heading "Custom Fields" [level=6] [ref=e717]
+            - separator [ref=e718]
+            - generic [ref=e719]:
+              - generic [ref=e721]:
+                - generic [ref=e723]:
+                  - generic [ref=e725]: Blood Type
+                  - generic [ref=e728] [cursor=pointer]:
+                    - generic [ref=e729]: "-- Select --"
+                    - generic [ref=e731]: 
+                - generic [ref=e733]:
+                  - generic [ref=e735]: r
+                  - textbox [ref=e737]
+                - generic [ref=e739]:
+                  - generic [ref=e741]: Test_Field
+                  - textbox [ref=e743]
+              - separator [ref=e744]
+              - button "Save" [ref=e746] [cursor=pointer]
+        - generic [ref=e747]:
+          - separator [ref=e748]
+          - generic [ref=e750]:
+            - heading "Attachments" [level=6] [ref=e751]
+            - button " Add" [ref=e752] [cursor=pointer]:
+              - generic [ref=e753]: 
+              - text: Add
+          - generic [ref=e754]:
+            - separator [ref=e755]
+            - generic [ref=e757]: No Records Found
+          - table [ref=e759]:
+            - rowgroup [ref=e760]:
+              - row " File Name Description Size Type Date Added Added By Actions" [ref=e761]:
+                - columnheader "" [ref=e762]:
+                  - generic [ref=e764] [cursor=pointer]:
+                    - checkbox "" [ref=e765]
+                    - generic [ref=e767]: 
+                - columnheader "File Name" [ref=e768]
+                - columnheader "Description" [ref=e769]
+                - columnheader "Size" [ref=e770]
+                - columnheader "Type" [ref=e771]
+                - columnheader "Date Added" [ref=e772]
+                - columnheader "Added By" [ref=e773]
+                - columnheader "Actions" [ref=e774]
+            - rowgroup
+    - generic [ref=e775]:
+      - paragraph [ref=e776]: OrangeHRM OS 5.8
+      - paragraph [ref=e777]:
+        - text: © 2005 - 2026
+        - link "OrangeHRM, Inc" [ref=e778] [cursor=pointer]:
+          - /url: http://www.orangehrm.com
+        - text: . All rights reserved.
+```

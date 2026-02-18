@@ -1,0 +1,205 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - generic:
+    - complementary [ref=e4]:
+      - navigation "Sidepanel" [ref=e5]:
+        - generic [ref=e6]:
+          - link "client brand banner" [ref=e7] [cursor=pointer]:
+            - /url: https://www.orangehrm.com/
+            - img "client brand banner" [ref=e9]
+          - text: 
+        - generic [ref=e10]:
+          - generic [ref=e11]:
+            - generic [ref=e12]:
+              - textbox "搜索" [ref=e15]
+              - button "" [ref=e16] [cursor=pointer]:
+                - generic [ref=e17]: 
+            - separator [ref=e18]
+          - list [ref=e19]:
+            - listitem [ref=e20]:
+              - link "管理员" [ref=e21] [cursor=pointer]:
+                - /url: /web/index.php/admin/viewAdminModule
+                - generic [ref=e24]: 管理员
+            - listitem [ref=e25]:
+              - link "个人信息管理系统" [ref=e26] [cursor=pointer]:
+                - /url: /web/index.php/pim/viewPimModule
+                - generic [ref=e40]: 个人信息管理系统
+            - listitem [ref=e41]:
+              - link "休假" [ref=e42] [cursor=pointer]:
+                - /url: /web/index.php/leave/viewLeaveModule
+                - generic [ref=e45]: 休假
+            - listitem [ref=e46]:
+              - link "时间" [ref=e47] [cursor=pointer]:
+                - /url: /web/index.php/time/viewTimeModule
+                - generic [ref=e53]: 时间
+            - listitem [ref=e54]:
+              - link "招聘" [ref=e55] [cursor=pointer]:
+                - /url: /web/index.php/recruitment/viewRecruitmentModule
+                - generic [ref=e61]: 招聘
+            - listitem [ref=e62]:
+              - link "我的信息" [ref=e63] [cursor=pointer]:
+                - /url: /web/index.php/pim/viewMyDetails
+                - generic [ref=e69]: 我的信息
+            - listitem [ref=e70]:
+              - link "绩效" [ref=e71] [cursor=pointer]:
+                - /url: /web/index.php/performance/viewPerformanceModule
+                - generic [ref=e79]: 绩效
+            - listitem [ref=e80]:
+              - link "仪表盘" [ref=e81] [cursor=pointer]:
+                - /url: /web/index.php/dashboard/index
+                - generic [ref=e84]: 仪表盘
+            - listitem [ref=e85]:
+              - link "Directory" [ref=e86] [cursor=pointer]:
+                - /url: /web/index.php/directory/viewDirectory
+                - generic [ref=e89]: Directory
+            - listitem [ref=e90]:
+              - link "Maintenance" [ref=e91] [cursor=pointer]:
+                - /url: /web/index.php/maintenance/viewMaintenanceModule
+                - generic [ref=e95]: Maintenance
+            - listitem [ref=e96]:
+              - link "Claim" [ref=e97] [cursor=pointer]:
+                - /url: /web/index.php/claim/viewClaimModule
+                - img [ref=e100]
+                - generic [ref=e104]: Claim
+            - listitem [ref=e105]:
+              - link "激动" [ref=e106] [cursor=pointer]:
+                - /url: /web/index.php/buzz/viewBuzz
+                - generic [ref=e109]: 激动
+    - banner [ref=e110]:
+      - generic [ref=e111]:
+        - generic [ref=e112]:
+          - text: 
+          - heading "仪表盘" [level=6] [ref=e114]
+        - link "Upgrade" [ref=e116]:
+          - /url: https://orangehrm.com/open-source/upgrade-to-advanced
+          - button "Upgrade" [ref=e117] [cursor=pointer]: Upgrade
+        - list [ref=e123]:
+          - listitem [ref=e124]:
+            - generic [ref=e125] [cursor=pointer]:
+              - img "profile picture" [ref=e126]
+              - paragraph [ref=e127]: YukoPranav Testing Hozumi
+              - generic [ref=e128]: 
+      - navigation "Topbar Menu" [ref=e130]:
+        - list [ref=e131]:
+          - button "" [ref=e133] [cursor=pointer]:
+            - generic [ref=e134]: 
+  - generic [ref=e135]:
+    - generic [ref=e137]:
+      - generic [ref=e139]:
+        - generic [ref=e141]:
+          - generic [ref=e142]: 
+          - paragraph [ref=e143]: Time at Work
+        - separator [ref=e144]
+        - generic [ref=e146]:
+          - generic [ref=e147]:
+            - img "profile picture" [ref=e149]
+            - generic [ref=e150]:
+              - paragraph [ref=e151]: Punched Out
+              - paragraph [ref=e152]: "Punched Out: Mar 29th at 01:19 PM (GMT 7)"
+          - generic [ref=e153]:
+            - generic [ref=e154]: 0h 0m Today
+            - button "" [ref=e155] [cursor=pointer]:
+              - generic [ref=e156]: 
+          - separator [ref=e157]
+          - generic [ref=e158]:
+            - generic [ref=e159]:
+              - paragraph [ref=e160]: This Week
+              - paragraph [ref=e161]: Jan 26 - Feb 01
+            - generic [ref=e162]:
+              - generic [ref=e163]: 
+              - paragraph [ref=e164]: 0h 0m
+      - generic [ref=e168]:
+        - generic [ref=e170]:
+          - generic [ref=e171]: 
+          - paragraph [ref=e172]: My Actions
+        - separator [ref=e173]
+        - generic [ref=e176]:
+          - button [ref=e177] [cursor=pointer]
+          - paragraph [ref=e186] [cursor=pointer]: (1) Candidate to Interview
+      - generic [ref=e188]:
+        - generic [ref=e190]:
+          - generic [ref=e191]: 
+          - paragraph [ref=e192]: Quick Launch
+        - separator [ref=e193]
+        - generic [ref=e195]:
+          - generic [ref=e196]:
+            - button "分配休假" [ref=e197] [cursor=pointer]
+            - generic "分配休假" [ref=e200]:
+              - paragraph [ref=e201]: 分配休假
+          - generic [ref=e202]:
+            - button "休假列表" [ref=e203] [cursor=pointer]
+            - generic "休假列表" [ref=e210]:
+              - paragraph [ref=e211]: 休假列表
+          - generic [ref=e212]:
+            - button "工时表" [ref=e213] [cursor=pointer]
+            - generic "工时表" [ref=e219]:
+              - paragraph [ref=e220]: 工时表
+          - generic [ref=e221]:
+            - button "申请休假" [ref=e222] [cursor=pointer]
+            - generic "申请休假" [ref=e225]:
+              - paragraph [ref=e226]: 申请休假
+          - generic [ref=e227]:
+            - button "我的休假" [ref=e228] [cursor=pointer]
+            - generic "我的休假" [ref=e233]:
+              - paragraph [ref=e234]: 我的休假
+          - generic [ref=e235]:
+            - button "我的时间表" [ref=e236] [cursor=pointer]
+            - generic "我的时间表" [ref=e239]:
+              - paragraph [ref=e240]: 我的时间表
+      - generic [ref=e242]:
+        - generic [ref=e244]:
+          - generic [ref=e245]: 
+          - paragraph [ref=e246]: Buzz Latest Posts
+        - separator [ref=e247]
+        - generic [ref=e249]:
+          - generic [ref=e250]:
+            - generic [ref=e251] [cursor=pointer]:
+              - img "profile picture" [ref=e253]
+              - generic [ref=e254]:
+                - paragraph [ref=e255]: YukoPranav Testing CubaanCubaan Hozumi
+                - paragraph [ref=e256]: 2026-28-01 01:36 PM
+            - separator [ref=e257]
+            - paragraph [ref=e258]: my home
+            - img [ref=e259]
+          - generic [ref=e260]:
+            - generic [ref=e261] [cursor=pointer]:
+              - img "profile picture" [ref=e263]
+              - generic [ref=e264]:
+                - paragraph [ref=e265]: YukoPranav Testing CubaanCubaan Hozumi
+                - paragraph [ref=e266]: 2020-08-10 09:08 AM
+            - separator [ref=e267]
+            - paragraph [ref=e268]: "Hi All; Linda has been blessed with a baby boy! Linda: With love, we welcome your dear new baby to this world. Congratulations!"
+      - generic [ref=e270]:
+        - generic [ref=e271]:
+          - paragraph [ref=e276]: Employees on Leave Today
+          - generic [ref=e277] [cursor=pointer]: 
+        - separator [ref=e278]
+        - generic [ref=e280]:
+          - img "No Content" [ref=e281]
+          - paragraph [ref=e282]: No Employees are on Leave Today
+      - generic [ref=e284]:
+        - generic [ref=e286]:
+          - generic [ref=e287]: 
+          - paragraph [ref=e288]: Employee Distribution by Sub Unit
+        - separator [ref=e289]
+        - list [ref=e294]:
+          - listitem [ref=e295] [cursor=pointer]:
+            - generic "Human Resources" [ref=e297]
+      - generic [ref=e299]:
+        - generic [ref=e301]:
+          - generic [ref=e302]: 
+          - paragraph [ref=e303]: Employee Distribution by Location
+        - separator [ref=e304]
+        - list [ref=e309]:
+          - listitem [ref=e310] [cursor=pointer]:
+            - generic "Texas R&D" [ref=e312]
+    - generic [ref=e313]:
+      - paragraph [ref=e314]: OrangeHRM OS 5.8
+      - paragraph [ref=e315]:
+        - text: © 2005 - 2026
+        - link "OrangeHRM, Inc" [ref=e316] [cursor=pointer]:
+          - /url: http://www.orangehrm.com
+        - text: . All rights reserved.
+```
